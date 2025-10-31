@@ -1,3 +1,13 @@
+@font-face {
+    font-family: "Sixtyfour_Convergence";
+    src: url(Sixtyfour_Convergence)
+    format("truetype");
+}
+
+body {
+    font-family: Sixtyfour_Convergence, sans-serif;
+}
+
 :root {
     box-sizing: border-box;
     font-size: 16px;
